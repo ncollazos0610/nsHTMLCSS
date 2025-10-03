@@ -14,23 +14,6 @@
     background: #0e1116; /* azul oscuro con toque púrpura */
   }
 
-  /* Otras ideas que puedes probar */
-  body.dark-gray {
-    background: #2b2b2b; /* gris oscuro elegante */
-  }
-
-  body.dark-blue {
-    background: #0f3460; /* azul marino intenso */
-  }
-
-  body.dark-green {
-    background: #1c3a2e; /* verde oscuro sobrio */
-  }
-
-  body.dark-purple {
-    background: #2e1a47; /* púrpura profundo */
-  }
-
   /* ---------------- CONTAINER ---------------- */
   .container {
     max-width: 1200px;
@@ -181,6 +164,48 @@
     gap: 0.8rem;
   }
 
+  /* ---------------- BANNER ---------------- */
+  .banner {
+    position: relative;
+    background: url("img/\(5\).png") no-repeat center/cover;
+    /* height: 1000px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+  .banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+  }
+  .banner-content {
+    position: relative;
+    margin-left: 50px;
+    z-index: 1;
+    max-width: 500px;
+    text-align: left;
+  }
+  .banner-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .banner h1{
+    text-align: left;
+    color: rgb(255, 255, 255);
+  }
+  .banner p{
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: #E0E0E0; /* gris claro en vez de blanco puro */
+    max-width: 500px;
+  }
+  .banner-content p strong {
+    color: #4CAF50; /* destacar con verde natural */
+  }
+
   /* Contenedor para agrupar nav + botones */
   .menu-right {
     display: flex;
@@ -282,48 +307,7 @@
   }
 
 
-  /* ---------------- BANNER ---------------- */
-  .banner {
-    position: relative;
-    background: url("img/\(5\).png") no-repeat center/cover;
-    height: 1000px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: left;
-    color: white;
-  }
-  .banner-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.55);
-  }
-  .banner-content {
-    position: relative;
-    margin-right: 1200px;
-    z-index: 1;
-    max-width: 500px;
-    text-align: left;
-  }
-  .banner-buttons {
-    margin-top: 20px;
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-  }
-  .banner h1{
-    text-align: left;
-    color: rgb(255, 255, 255);
-  }
-  .banner p{
-    font-size: 1.2rem;
-    line-height: 1.7;
-    color: #E0E0E0; /* gris claro en vez de blanco puro */
-    max-width: 500px;
-  }
-  .banner-content p strong {
-    color: #4CAF50; /* destacar con verde natural */
-  }
+  
 
   /* ---------------- CTA ---------------- */
   .cta {
